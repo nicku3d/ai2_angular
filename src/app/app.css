@@ -1,0 +1,11 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #173450;
+  padding: 18px 24px;
+}
+h1 { margin: 0; font-size: 26px; color: white; }
+nav a { color: white; margin-left: 22px; }
+main { padding: 16px 24px; background: #ffffffcf; }
+footer { border-top: 2px solid #006963; padding: 12px 24px; font-size: 15px; }

@@ -1,0 +1,7 @@
+<p>ID: {{ id }}</p>
+@if (person) {
+  <h2>{{ person.firstName }} {{ person.lastName }}</h2>
+  <p>Wiek: {{ person.age }}</p>
+  <p>Adres: {{ person.address.street }},
+    {{ person.address.postCode }} {{ person.address.city }}</p>
+}

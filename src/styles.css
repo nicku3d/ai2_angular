@@ -1,1 +1,9 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=39266");
+  font: 18px/1.5 Arial, sans-serif;
+  color: #172d44;
+  margin: 32px auto;
+  max-width: 760px;
+}
+a { color: #006963; }
+button { font: inherit; cursor: pointer; }
